@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #fbfcfb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: #fbfcfb;
+  color: #172033;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: #cdeee4;
+}
+
+.soft-grid {
+  background-image:
+    linear-gradient(rgba(31, 157, 122, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(31, 157, 122, 0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
